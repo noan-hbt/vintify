@@ -1,12 +1,14 @@
-<img src=".github/cover.webp" width="100%" alt="A vintage clothes shop at sunset">
+<img src=".github/cover.webp" width="100%" alt="Une friperie au coucher du soleil">
 
 # Vintify
 
-A synchronous, typed, self-contained HTTP client for Vinted's undocumented internal API.
+Vintify permet de rechercher des articles sur Vinted depuis Python. Son client HTTP synchrone et typé utilise l’API interne de Vinted.
 
-> The repository also contains a **full Discord bot** (alerts for new listings, price drops,
-> item tracking) that can be deployed on Railway: see
-> [discord_bot/README.md](discord_bot/README.md).
+Le [bot Discord](discord_bot/README.md) suit les articles et signale les nouvelles annonces et les baisses de prix. Tu peux le déployer sur Railway.
+
+> **À savoir** · L’API est privée et non documentée. Elle peut changer sans préavis. Respecte les conditions de Vinted et limite la fréquence des requêtes.
+
+## Documentation technique en anglais
 
 The library provides a stable interface for monitoring scripts, Discord bots and listing analysis tools. It handles session bootstrap, the CSRF token, retries, backoff, pagination, data normalization and authenticated endpoints.
 
