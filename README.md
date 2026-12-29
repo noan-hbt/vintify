@@ -1,4 +1,6 @@
-# Vinted Scraper
+<img src=".github/cover.webp" width="100%" alt="A vintage clothes shop at sunset">
+
+# Vintify
 
 A synchronous, typed, self-contained HTTP client for Vinted's undocumented internal API.
 
