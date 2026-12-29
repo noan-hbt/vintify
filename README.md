@@ -1,4 +1,4 @@
-<img src=".github/cover.webp" width="100%" alt="Une friperie au coucher du soleil">
+<img src=".github/risoprint.webp" width="100%" alt="VINTIFY Client Python pour Vinted et bot Discord pour suivre les annonces et les prix. Python · HTTPX · Discord">
 
 # Vintify
 
